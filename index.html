@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dilshan Chamara — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Dilshan Chamara — Creative Designer, Motion Graphics & 3D Artist. Portfolio and CV." />
+
+  <style>
+    :root{
+      --bg:#0b0d0f;
+      --panel:#0f1113;
+      --muted:#9aa5b2;
+      --accent:#8aff4d;
+      --white:#e9eff3;
+      --card:#0b0f12;
+      --glass: rgba(255,255,255,0.02);
+      --radius:12px;
+      --max-width:1200px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:"Open Sans",system-ui,Segoe UI,Roboto,Arial;color:var(--white);background:var(--bg)}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:var(--max-width);margin:28px auto;padding:24px;display:grid;grid-template-columns:1fr 340px;gap:28px}
+    .main{padding:0}
+    .sidebar{position:sticky;top:28px;height:calc(100vh - 56px);overflow:auto;padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.012), rgba(255,255,255,0.01));border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+    .hero{
+      display:flex;gap:20px;align-items:center;padding:28px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)
+    }
+    .hero .left{flex:1}
+    .brand-title{font-family:"Montserrat";font-weight:800;font-size:28px;margin:0 0 8px 0;letter-spacing:0.6px}
+    .brand-sub{color:var(--muted);margin:0 0 12px 0}
+    .hero p.lead{color:var(--muted);margin:0 0 14px 0;line-height:1.5}
+    .hero .cta{display:flex;gap:10px}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--white);font-weight:600;cursor:pointer
+    }
+    .btn.primary{background:var(--accent);color:#081014;border:0}
+    .profile-card{width:220px;padding:14px;border-radius:10px;background:transparent;text-align:center;border:1px solid rgba(255,255,255,0.03)}
+    .avatar{width:120px;height:120px;border-radius:12px;margin:0 auto 10px;overflow:hidden;border:1px solid rgba(255,255,255,0.04)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .profile-card h4{margin:6px 0 4px 0;font-family:"Montserrat";font-size:15px}
+    .small-muted{color:var(--muted);font-size:13px;margin:0}
+
+    .section{margin-top:22px}
+    .section h3{font-family:"Montserrat";font-size:16px;margin:0 0 10px 0}
+    .project-list{display:flex;flex-direction:column;gap:16px}
+    .project{
+      display:grid;grid-template-columns:220px 1fr;gap:16px;padding:16px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)
+    }
+    .project .thumb{width:100%;height:140px;border-radius:8px;background-size:cover;background-position:center}
+    .project h4{margin:0 0 6px 0;font-family:"Montserrat";font-size:15px}
+    .project p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+    .project .meta{margin-top:10px;display:flex;gap:12px;align-items:center}
+    .tag{background:rgba(255,255,255,0.02);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
+
+    .about-card{padding:16px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)}
+    .about-card p{color:var(--muted);line-height:1.6;margin:0}
+
+    .contact-card{margin-top:14px;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.03)}
+    .input, textarea{width:100%;padding:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);border-radius:8px;color:var(--white);margin-top:8px}
+    textarea{resize:vertical;min-height:110px}
+
+    .mini-project{display:flex;gap:10px;align-items:center;padding:10px;border-radius:8px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.03);margin-bottom:12px}
+    .mini-thumb{width:64px;height:56px;border-radius:6px;background-size:cover;background-position:center;flex-shrink:0}
+    .mini-title{font-weight:700;font-size:13px;margin:0}
+    .mini-sub{font-size:12px;color:var(--muted);margin:0}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px;padding-bottom:40px}
+
+    @media (max-width:1060px){
+      .container{grid-template-columns:1fr 320px;padding:18px}
+    }
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr;gap:18px}
+      .sidebar{position:relative;height:auto;overflow:visible}
+      .profile-card{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <script>
+    const CV_LINK = "Dilshan_Chamara_Resume.pdf";
+    const PROFILE_IMG = "profile.jpg";
+  </script>
+
+  <div class="container" role="main" aria-label="Portfolio container">
+
+    <div class="main">
+      <div class="hero" id="home">
+        <div class="left">
+          <h1 class="brand-title">DILSHAN CHAMARA KOTIKAWATTA</h1>
+          <div class="brand-sub">Creative Designer · Motion Graphics · 3D & VR</div>
+          <p class="lead">I produce high-quality animations, visual effects and immersive 3D environments that help brands tell stronger stories. Experienced in Lottie animations, app creatives, social video edits and VR UI design.</p>
+
+          <div class="cta">
+            <a class="btn primary" href="#" onclick="event.preventDefault(); window.open(CV_LINK,'_blank')">📄 Download CV</a>
+            <a class="btn" href="https://www.behance.net/dilshanchamara1" target="_blank" rel="noopener">🎨 View Behance</a>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+            <div class="tag">Colombo, Sri Lanka</div>
+            <div class="tag">Motion Graphics</div>
+            <div class="tag">Lottie · 3D · Video</div>
+          </div>
+        </div>
+
+        <div style="width:220px">
+          <div class="profile-card">
+            <div class="avatar" id="heroAvatar"><img src="" alt="profile" id="profileImg"></div>
+            <h4>Dilshan Chamara</h4>
+            <div class="small-muted">Creative Designer & Motion Graphics Artist</div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:center">
+              <a class="btn" href="https://www.linkedin.com/in/dilshan-chamara-kotikawatta-99ba63109/" target="_blank">LinkedIn</a>
+              <a class="btn" href="https://www.behance.net/dilshanchamara1" target="_blank">Behance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" id="projects">
+        <h3>Featured Projects</h3>
+        <div class="project-list">
+          <div class="project">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1509233725247-26f6e3b8d5c2?auto=format&fit=crop&w=1200&q=60')"></div>
+            <div>
+              <h4>Promotional landing page & app creatives</h4>
+              <p class="muted">Designed marketing artwork, animated banner creatives, and short promo videos used across app stores and social campaigns to increase conversions and installs.</p>
+              <div class="meta">
+                <div class="tag">Video Editing</div>
+                <div class="tag">Marketing</div>
+                <a class="btn" href="https://www.behance.net/gallery/236040207/Video-Editing" target="_blank">View on Behance</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=60')"></div>
+            <div>
+              <h4>3D Environment Design</h4>
+              <p class="muted">Concept design and production of VR-ready environments for the Drawing Desk VR project — assets, lighting and layout optimised for real-time rendering.</p>
+              <div class="meta">
+                <div class="tag">3D</div>
+                <div class="tag">VR</div>
+                <a class="btn" href="https://www.behance.net/gallery/236034713/3D-Environment-Design" target="_blank">View on Behance</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1200&q=60')"></div>
+            <div>
+              <h4>In-App Animations & Lottie</h4>
+              <p class="muted">Micro-interactions and onboarding animations created as Lottie files for app integrations, improving user delight and retention.</p>
+              <div class="meta">
+                <div class="tag">Lottie</div>
+                <div class="tag">UI</div>
+                <a class="btn" href="https://www.behance.net/gallery/236030489/In-App-Animations" target="_blank">View on Behance</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section" id="about">
+        <h3>About</h3>
+        <div class="about-card" style="margin-top:10px">
+          <p>I’m a Sri Lanka–based Motion Graphics Designer and 3D Artist with over 8 years of experience creating animations, visual effects, and immersive environments. I combine creative visuals with technical workflows — from Lottie animations and UI motion to environment modelling and social video editing.</p>
+        </div>
+      </div>
+
+      <div class="section" id="contact">
+        <h3>Let’s Connect</h3>
+        <div class="contact-card">
+          <form id="contactForm" onsubmit="handleContact(event)">
+            <input class="input" id="name" name="name" placeholder="Your name" required>
+            <input class="input" id="email" name="email" type="email" placeholder="Email" required>
+            <textarea id="message" name="message" placeholder="Message"></textarea>
+            <div style="display:flex;justify-content:flex-end;margin-top:10px">
+              <button class="btn primary" type="submit">Send Message</button>
+            </div>
+            <p id="status" class="small-muted" style="margin-top:8px;display:none"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="sidebar" aria-label="Sidebar">
+      <div style="text-align:center;margin-bottom:12px">
+        <div style="font-weight:800;font-family:Montserrat;font-size:13px;color:var(--muted)">PROFILE</div>
+      </div>
+
+      <div class="mini-card" style="margin-bottom:14px">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div style="width:72px;height:72px;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.04)">
+            <img src="" alt="profile mini" id="miniProfile" style="width:100%;height:100%;object-fit:cover;display:block">
+          </div>
+          <div>
+            <div style="font-weight:700">Dilshan Chamara</div>
+            <div class="small-muted">Motion Graphics · 3D</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-bottom:14px">
+        <div style="font-weight:700;margin-bottom:8px">Contact</div>
+        <div class="small-muted" style="margin-bottom:8px">📧 <a href="mailto:dilshanchamara78@gmail.com" style="color:var(--accent)">dilshanchamara78@gmail.com</a></div>
+        <div class="small-muted">📱 <a href="https://wa.me/94774008756" style="color:var(--accent)">+94 774 008 756</a></div>
+        <div style="margin-top:10px"><a class="btn" href="https://www.linkedin.com/in/dilshan-chamara-kotikawatta-99ba63109/" target="_blank">LinkedIn</a></div>
+      </div>
+
+      <div style="margin-bottom:8px;font-weight:700">Featured</div>
+      <div class="mini-project">
+        <div class="mini-thumb" style="background-image:url('https://images.unsplash.com/photo-1509233725247-26f6e3b8d5c2?auto=format&fit=crop&w=800&q=60')"></div>
+        <div>
+          <p class="mini-title">Promo landing page</p>
+          <p class="mini-sub">Video & store creatives</p>
+        </div>
+      </div>
+
+      <div class="mini-project">
+        <div class="mini-thumb" style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=60')"></div>
+        <div>
+          <p class="mini-title">3D Environments</p>
+          <p class="mini-sub">VR-ready scenes</p>
+        </div>
+      </div>
+
+      <div style="margin-top:14px">
+        <a class="btn" href="#" onclick="event.preventDefault(); window.open(CV_LINK,'_blank')">📄 Download CV</a>
+      </div>
+
+      <div style="height:28px"></div>
+      <div style="font-size:12px;color:var(--muted);line-height:1.4">
+        © <span id="year"></span> Dilshan Chamara
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function setImage(elId, path, fallbackText){
+      const el = document.getElementById(elId);
+      fetch(path, {method:'HEAD'}).then(r=>{
+        if(r.ok) el.src = path;
+        else el.src = 'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#122027"/><text x="50%" y="50%" fill="#7fb7a6" font-family="Montserrat" font-size="30" text-anchor="middle" dy=".3em">${fallbackText}</text></svg>`);
+      }).catch(()=>{ el.src = 'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><rect width="100%" height="100%" fill="#122027"/><text x="50%" y="50%" fill="#7fb7a6" font-family="Montserrat" font-size="30" text-anchor="middle" dy=".3em">${fallbackText}</text></svg>`);});
+    }
+
+    setImage('profileImg', PROFILE_IMG, 'Dilshan');
+    setImage('miniProfile', PROFILE_IMG, 'DC');
+
+    function handleContact(e){
+      e.preventDefault();
+      const st = document.getElementById('status');
+      st.style.display = 'block';
+      st.textContent = 'Sending...';
+      setTimeout(()=>{ st.textContent = 'Message sent (demo). To receive messages configure a backend endpoint or Formspree/Netlify Forms.'; document.getElementById('contactForm').reset(); }, 1000);
+    }
+  </script>
+</body>
+</html>
